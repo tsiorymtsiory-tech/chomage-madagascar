@@ -1,0 +1,240 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #123c69;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.intro {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.intro h2 {
+    color: #123c69;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+.regions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.region {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000015;
+    border-left: 5px solid #123c69;
+    transition: 0.3s;
+}
+
+.region:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #00000020;
+}
+
+.region h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.region p {
+    font-size: 26px;
+    font-weight: bold;
+    color: #123c69;
+}
+
+
+#recherche {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    border: 2px solid #dbe3ed;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+#recherche:focus {
+    border-color: #123c69;
+}
+
+.tableau-dirigeants {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tableau-dirigeants th {
+    background: #123c69;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.tableau-dirigeants td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tableau-dirigeants tr:hover {
+    background: #eaf2f8;
+}
+
+.tableau-dirigeants tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===== DESIGN MODERNE BLEU NUIT ===== */
+
+body {
+    background: #0b1120;
+    color: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+header {
+    background: linear-gradient(135deg, #101827, #173d68);
+    color: #ffffff;
+    padding: 55px 25px;
+    text-align: center;
+    border-bottom: 1px solid #263e60;
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 17px;
+}
+
+main {
+    max-width: 1200px;
+}
+
+h2, h3 {
+    color: #60a5fa;
+}
+
+section, .intro {
+    background: #111c2e;
+    color: #f1f5f9;
+    border: 1px solid #263e60;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px auto;
+    box-shadow: none;
+}
+
+p, li, strong, label, td {
+    color: #e2e8f0;
+    line-height: 1.8;
+    text-shadow: none;
+}
+
+.region {
+    background: #17243a;
+    color: #ffffff;
+    border: 1px solid #304765;
+    border-left: 5px solid #3b82f6;
+}
+
+.region h3 {
+    color: #ffffff;
+}
+
+.region p {
+    color: #60a5fa;
+}
+
+.tableau-dirigeants {
+    background: #17243a;
+}
+
+.tableau-dirigeants td {
+    color: #e2e8f0;
+}
+
+footer {
+    background: #080d18;
+    color: #cbd5e1;
+    padding: 25px;
+    text-align: center;
+}
+
+a {
+    color: #60a5fa;
+}
+.info.legend {
+    color: #111827;
+    background: #ffffff !important;
+    font-size: 14px;
+    font-weight: bold;
+    opacity: 1;
+    text-shadow: none;
+}
+
+/* BANNIERE PRINCIPALE */
+.banniere {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #0b1120;
+    border: none;
+    border-radius: 0;
+}
+
+.banniere img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: cover;
+}

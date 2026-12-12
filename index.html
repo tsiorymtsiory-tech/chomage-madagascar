@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chômage à Madagascar</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+</head>
+<body>
+
+    <header class="banniere">
+    <img src="Chômage à Madagascar _ statistiques régionales.png"
+         alt="Chômage et statistiques à Madagascar">
+</header>
+
+    <main>
+     <section class="bienvenue">
+    <span class="sous-titre">PLATEFORME STATISTIQUE</span>
+
+    <h2>Bienvenue sur Madagascar Emploi</h2>
+
+    <p>
+        Explorez les statistiques du chômage à Madagascar
+        grâce à une plateforme interactive dédiée à l'analyse
+        du marché du travail.
+    </p>
+
+    <p>
+        Découvrez l'évolution du chômage, comparez les régions
+        et analysez les données à travers des cartes interactives,
+        des graphiques et des tableaux.
+    </p>
+</section>
+        
+<section class="intro">
+    <h2>Statistiques régionales</h2>
+    <p>Découvrez les taux de chômage par région.</p>
+
+    
+
+<input
+    type="text"
+    id="recherche"
+    placeholder="Rechercher une région..."
+>
+
+
+
+<h2>Carte du chômage par région</h2>
+<p>Clique sur une région pour consulter son taux.</p>
+<div id="carte-madagascar" style="height: 600px; width: 100%;"></div>
+<h2>Classement des régions</h2>
+<p>Du taux de chômage le plus élevé au plus faible</p>
+
+<ol>
+<li>Atsimo-Atsinanana : <strong>22,7 %</strong></li>
+<li>Amoron'i Mania : <strong>20,8 %</strong></li>
+<li>Androy : <strong>12,7 %</strong></li>
+<li>Vatovavy : <strong>11,3 %</strong></li>
+<li>Analanjirofo : <strong>10,7 %</strong></li>
+<li>Melaky : <strong>10,7 %</strong></li>
+<li>Alaotra-Mangoro : <strong>9,0 %</strong></li>
+<li>Atsimo-Andrefana : <strong>8,6 %</strong></li>
+<li>Fitovinany : <strong>8,6 %</strong></li>
+<li>Atsinanana : <strong>6,2 %</strong></li>
+<li>Analamanga : <strong>6,1 %</strong></li>
+<li>Anosy : <strong>6,0 %</strong></li>
+<li>Matsiatra Ambony : <strong>5,7 %</strong></li>
+<li>Boeny : <strong>4,9 %</strong></li>
+<li>Ihorombe : <strong>4,6 %</strong></li>
+<li>Sava : <strong>4,1 %</strong></li>
+<li>Diana : <strong>3,7 %</strong></li>
+<li>Betsiboka : <strong>3,5 %</strong></li>
+<li>Menabe : <strong>3,3 %</strong></li>
+<li>Sofia : <strong>3,1 %</strong></li>
+<li>Vakinankaratra : <strong>2,6 %</strong></li>
+<li>Bongolava : <strong>1,1 %</strong></li>
+<li>Itasy : <strong>0,9 %</strong></li>
+</ol>
+<h3>Top 5 des régions avec le chômage le plus faible</h3>
+
+<ol>
+    <li>Itasy : 0,9 %</li>
+    <li>Bongolava : 1,1 %</li>
+    <li>Vakinankaratra : 2,6 %</li>
+    <li>Sofia : 3,1 %</li>
+    <li>Menabe : 3,3 %</li>
+</ol>
+
+<h2>Classement des régions</h2>
+<p>Du taux de chômage le plus élevé au plus faible</p>
+<div class="region"><h3>Alaotra-Mangoro</h3><p>9,0 %</p></div>
+<div class="region"><h3>Amoron'i Mania</h3><p>20,8 %</p></div>
+<div class="region"><h3>Analamanga</h3><p>6,1 %</p></div>
+<div class="region"><h3>Analanjirofo</h3><p>10,7 %</p></div>
+<div class="region"><h3>Androy</h3><p>12,7 %</p></div>
+<div class="region"><h3>Anosy</h3><p>6,0 %</p></div>
+<div class="region"><h3>Atsimo-Andrefana</h3><p>8,6 %</p></div>
+<div class="region"><h3>Atsimo-Atsinanana</h3><p>22,7 %</p></div>
+<div class="region"><h3>Atsinanana</h3><p>6,2 %</p></div>
+<div class="region"><h3>Betsiboka</h3><p>3,5 %</p></div>
+<div class="region"><h3>Boeny</h3><p>4,9 %</p></div>
+<div class="region"><h3>Bongolava</h3><p>1,1 %</p></div>
+<div class="region"><h3>Diana</h3><p>3,7 %</p></div>
+<div class="region"><h3>Ihorombe</h3><p>4,6 %</p></div>
+<div class="region"><h3>Itasy</h3><p>0,9 %</p></div>
+<div class="region"><h3>Matsiatra Ambony</h3><p>5,7 %</p></div>
+<div class="region"><h3>Melaky</h3><p>10,7 %</p></div>
+<div class="region"><h3>Menabe</h3><p>3,3 %</p></div>
+<div class="region"><h3>Sava</h3><p>4,1 %</p></div>
+<div class="region"><h3>Sofia</h3><p>3,1 %</p></div>
+<div class="region"><h3>Vakinankaratra</h3><p>2,6 %</p></div>
+<div class="region"><h3>Vatovavy</h3><p>11,3 %</p></div>
+<div class="region"><h3>Fitovinany</h3><p>8,6 %</p></div>
+
+<p class="source">
+  Source : INSTAT Madagascar, Enquête Permanente auprès des Ménages (EPM) 2021-2022,
+  tableau D.9, page 359.
+  <a href="https://instat.mg/index.php/p/epm-enquete-permanente-aupres-des-menages-2021-2022"
+     target="_blank">
+    Consulter le rapport officiel
+  </a>.
+</p>
+
+    </div>
+</section>
+
+   
+<section class="intro">
+    <h2>Analyse politique et chômage</h2>
+    <p>
+        Découvrez l'évolution du chômage à Madagascar
+        selon les différentes périodes de gouvernance.
+    </p>
+
+    <h3>Comparaison des régimes politiques</h3>
+    
+<table class="tableau-dirigeants">
+    <thead>
+        <tr>
+            <th>Dirigeant</th>
+            <th>Période</th>
+            <th>Type de régime</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Didier Ratsiraka</td>
+            <td>2000 - 2002</td>
+            <td>Présidence</td>
+        </tr>
+
+        <tr>
+            <td>Marc Ravalomanana</td>
+            <td>2002 - 2009</td>
+            <td>Présidence</td>
+        </tr>
+
+        <tr>
+            <td>Andry Rajoelina</td>
+            <td>2009 - 2014</td>
+            <td>Transition</td>
+        </tr>
+
+        <tr>
+            <td>Hery Rajaonarimampianina</td>
+            <td>2014 - 2018</td>
+            <td>Présidence</td>
+        </tr>
+
+        <tr>
+            <td>Rivo Rakotovao</td>
+            <td>2018 - 2019</td>
+            <td>Intérim</td>
+        </tr>
+
+        <tr>
+            <td>Andry Rajoelina</td>
+            <td>2019 - 2025</td>
+            <td>Présidence</td>
+        </tr>
+
+        <tr>
+            <td>Michaël Randrianirina</td>
+            <td>2025 - aujourd'hui</td>
+            <td>Direction militaire</td>
+        </tr>
+    </tbody>
+</table>
+
+
+    <p>
+        Cette rubrique présente les statistiques du chômage
+        pendant les présidences, les transitions et les périodes
+        de direction militaire.
+    </p>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Statistiques du chômage à Madagascar</p>
+    </footer>
+
+
+<script>
+const recherche = document.getElementById("recherche");
+const regions = document.querySelectorAll(".region");
+
+recherche.addEventListener("input", function() {
+    const texte = recherche.value.toLowerCase();
+
+    regions.forEach(function(region) {
+        const nom = region.querySelector("h3").textContent.toLowerCase();
+
+        if (nom.includes(texte)) {
+            region.style.display = "block";
+        } else {
+            region.style.display = "none";
+        }
+    });
+});
+</script>
+
+
+<section class="intro">
+    <h2>Évolution du chômage à Madagascar</h2>
+    <p>Évolution annuelle du taux de chômage depuis 2000.</p>
+
+    <div style="width:100%; max-width:800px; margin:auto;">
+        <canvas id="graphiqueChomage"></canvas>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+const annees = [
+  "2000","2001","2002","2003","2004","2005",
+  "2006","2007","2008","2009","2010","2011",
+  "2012","2013","2014","2015","2016","2017",
+  "2018","2019","2020","2021","2022","2023",
+  "2024","2025"
+];
+
+const taux = [
+  5.8,5.4,5.5,5.0,4.0,2.6,
+  2.9,3.2,3.4,3.9,4.3,2.5,
+  0.6,1.0,1.4,1.8,1.9,2.1,
+  2.3,2.5,3.3,3.5,3.2,3.0,
+  3.1,3.0
+];
+
+new Chart(document.getElementById("graphiqueChomage"), {
+    type: "line",
+
+    data: {
+        labels: annees,
+
+        datasets: [{
+            label: "Taux de chômage (%)",
+            data: taux,
+            borderColor: "#123c69",
+            backgroundColor: "rgba(18,60,105,0.15)",
+            fill: true,
+            tension: 0.3,
+            pointRadius: 4
+        }]
+    },
+
+    options: {
+        responsive: true,
+
+        plugins: {
+            legend: {
+                display: true
+            }
+        },
+
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: {
+                    display: true,
+                    text: "Pourcentage (%)"
+                }
+            },
+
+            x: {
+                title: {
+                    display: true,
+                    text: "Années"
+                }
+            }
+        }
+    }
+});
+</script>
+
+
+
+<section class="intro">
+    <h3>Source et méthodologie</h3>
+
+    <p>
+        Les données présentées proviennent des estimations
+        modélisées de l'Organisation internationale du Travail (OIT).
+    </p>
+
+    <p>
+        Indicateur : taux de chômage en pourcentage
+        de la population active.
+    </p>
+
+    <p>
+        Période étudiée : 2000 à 2025.
+    </p>
+
+    <p>
+        Source :
+        <a href="https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MG"
+           target="_blank">
+           Banque mondiale et OIT
+        </a>
+    </p>
+
+    <p>
+        Les données de 2026 ne sont pas encore disponibles
+        dans cette série.
+    </p>
+</section>
+
+
+<section class="intro">
+    <h2>Comparaison du chômage selon les régimes</h2>
+
+    <p>
+        Moyenne du taux de chômage pendant les années
+        civiles complètes de chaque période.
+    </p>
+
+    <div style="width:100%; max-width:800px; margin:auto;">
+        <canvas id="graphiqueRegimes"></canvas>
+    </div>
+
+    <p>
+        Source : OIT / Banque mondiale.
+        Les années de transition entre deux dirigeants
+        sont exclues de ces moyennes.
+    </p>
+</section>
+
+<script>
+
+const dirigeants = [
+    "Didier Ratsiraka",
+    "Marc Ravalomanana",
+    "Transition Rajoelina",
+    "Hery Rajaonarimampianina",
+    "Andry Rajoelina (2019-2022)",
+    "Andry Rajoelina (2024)"
+];
+
+const moyennes = [
+    5.55,
+    3.52,
+    2.10,
+    1.80,
+    3.13,
+    3.10
+];
+
+new Chart(document.getElementById("graphiqueRegimes"), {
+    type: "bar",
+
+    data: {
+        labels: dirigeants,
+
+        datasets: [{
+            label: "Taux moyen de chômage (%)",
+            data: moyennes,
+            backgroundColor: [
+                "#123c69",
+                "#2563eb",
+                "#0891b2",
+                "#0d9488",
+                "#7c3aed"
+            ]
+        }]
+    },
+
+    options: {
+        responsive: true,
+
+        scales: {
+            y: {
+                beginAtZero: true,
+                title: {
+                    display: true,
+                    text: "Taux de chômage (%)"
+                }
+            }
+        }
+    }
+});
+</script>
+
+
+<section class="intro">
+    <h2>Historique des gouvernements</h2>
+
+    <p>Chronologie des dirigeants de Madagascar depuis 2000.</p>
+
+    <table class="tableau-dirigeants">
+        <thead>
+            <tr>
+                <th>Dirigeant</th>
+                <th>Début</th>
+                <th>Fin</th>
+                <th>Régime</th>
+                <th>Statut statistique</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Didier Ratsiraka</td>
+                <td>2000</td>
+                <td>2002</td>
+                <td>Présidence</td>
+                <td>Partiel</td>
+            </tr>
+
+            <tr>
+                <td>Marc Ravalomanana</td>
+                <td>2002</td>
+                <td>2009</td>
+                <td>Présidence</td>
+                <td>À documenter</td>
+            </tr>
+
+            <tr>
+                <td>Andry Rajoelina</td>
+                <td>2009</td>
+                <td>2014</td>
+                <td>Transition</td>
+                <td>À documenter</td>
+            </tr>
+
+            <tr>
+                <td>Hery Rajaonarimampianina</td>
+                <td>2014</td>
+                <td>2018</td>
+                <td>Présidence</td>
+                <td>À documenter</td>
+            </tr>
+
+            <tr>
+                <td>Rivo Rakotovao</td>
+                <td>2018</td>
+                <td>2019</td>
+                <td>Intérim</td>
+                <td>À documenter</td>
+            </tr>
+
+            <tr>
+                <td>Andry Rajoelina</td>
+                <td>2019</td>
+                <td>2025</td>
+                <td>Présidence</td>
+                <td>À documenter</td>
+            </tr>
+
+            <tr>
+                <td>Michaël Randrianirina</td>
+                <td>2025</td>
+                <td>En cours</td>
+                <td>Direction militaire</td>
+                <td>Partiel</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script>
+const carte = L.map('carte-madagascar');
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap'
+}).addTo(carte);
+
+fetch('madagascar-regions.geojson')
+    .then(reponse => reponse.json())
+    .then(donnees => {
+    const taux = {
+        "Analamanga": 6.1,
+        "Vakinankaratra": 2.6,
+        "Itasy": 0.9,
+        "Bongolava": 1.1,
+        "Haute Matsiatra": 5.7,
+        "Amoron I Mania": 20.8,
+        "Ihorombe": 4.6,
+        "Atsimo Atsinanana": 22.7,
+        "Atsinanana": 6.2,
+        "Analanjirofo": 10.7,
+        "Alaotra Mangoro": 9.0,
+        "Boeny": 4.9,
+        "Sofia": 3.1,
+        "Betsiboka": 3.5,
+        "Melaky": 10.7,
+        "Atsimo Andrefana": 8.6,
+        "Androy": 12.7,
+        "Anosy": 6.0,
+        "Menabe": 3.3,
+        "Diana": 3.7,
+        "Sava": 4.1,
+        "Vatovavy": 11.3,
+        "Fitovinany": 8.6
+    };
+
+    const regions = L.geoJSON(donnees, {
+        style: function(feature) {
+            const valeur = taux[feature.properties['Région']];
+            let couleur = '#2ecc71';
+
+            if (valeur >= 5) couleur = '#f1c40f';
+            if (valeur >= 10) couleur = '#e67e22';
+            if (valeur >= 20) couleur = '#e74c3c';
+
+            return {
+                color: '#174a75',
+                weight: 2,
+                fillColor: couleur,
+                fillOpacity: 0.7
+            };
+        },
+
+        onEachFeature: function(feature, couche) {
+            const nom = feature.properties['Région'];
+            const valeur = taux[nom];
+
+            couche.bindPopup(
+                '<strong>' + nom + '</strong><br>Taux de chômage : ' +
+                (valeur !== undefined ? valeur + ' %' : 'Donnée indisponible')
+            );
+        }
+    }).addTo(carte);
+
+    carte.fitBounds(regions.getBounds());const legende = L.control({position: 'bottomright'});
+
+legende.onAdd = function(carte) {
+    const div = L.DomUtil.create('div', 'info legend');
+
+    div.style.background = 'white';
+    div.style.padding = '10px';
+    div.style.borderRadius = '8px';
+    div.style.lineHeight = '25px';
+
+    div.innerHTML =
+        '<strong>Taux de chômage</strong><br>' +
+        '<span style="color:#2ecc71">■</span> Moins de 5 %<br>' +
+        '<span style="color:#f1c40f">■</span> 5 à 9,9 %<br>' +
+        '<span style="color:#e67e22">■</span> 10 à 19,9 %<br>' +
+        '<span style="color:#e74c3c">■</span> 20 % et plus';
+
+    return div;
+};
+
+legende.addTo(carte);
+})
+        .catch(erreur => {
+    alert("Impossible de charger la carte. Vérifie le fichier GeoJSON.");
+    console.error(erreur);
+});
+</script>
+
+</body>
+</html>
